@@ -70,5 +70,77 @@
     "expected_docs": [
       "cicd_deployment"
     ]
+  },
+  {
+    "query": "Maximum execution duration before analytical dashboard SQL gets killed",
+    "expected_docs": [
+      "warehouse_sla"
+    ]
+  },
+  {
+    "query": "Daily cutoff time when accounting datasets become ready",
+    "expected_docs": [
+      "warehouse_sla"
+    ]
+  },
+  {
+    "query": "First-responder SLA target for severity-one outages",
+    "expected_docs": [
+      "incident_runbook"
+    ]
+  },
+  {
+    "query": "Deadline for sharing root cause review after an outage",
+    "expected_docs": [
+      "incident_runbook"
+    ]
+  },
+  {
+    "query": "Sensitive customer fields prohibited from third-party model prompts",
+    "expected_docs": [
+      "pii_compliance"
+    ]
+  },
+  {
+    "query": "Retention window before chat logs are scrubbed and deleted",
+    "expected_docs": [
+      "pii_compliance"
+    ]
+  },
+  {
+    "query": "Requests per minute quota for regular API consumers",
+    "expected_docs": [
+      "api_rate_limits"
+    ]
+  },
+  {
+    "query": "Backoff behavior expected after receiving a throttling status code",
+    "expected_docs": [
+      "api_rate_limits"
+    ]
+  },
+  {
+    "query": "Dollar ceiling for self-serve customer credits without supervisor sign-off",
+    "expected_docs": [
+      "refund_escalation"
+    ]
+  },
+  {
+    "query": "Turnaround window for contesting cardholder payment reversals",
+    "expected_docs": [
+      "refund_escalation"
+    ]
+  },
+  {
+    "query": "Container liveness URL and listening port for cloud rollouts",
+    "expected_docs": [
+      "cicd_deployment"
+    ]
+  },
+  {
+    "query": "Mandatory automated checks prior to main branch integration",
+    "expected_docs": [
+      "cicd_deployment"
+    ]
   }
 ]
