@@ -1,0 +1,74 @@
+[
+  {
+    "query": "What is the hard query timeout for BI dashboards on BI_WH?",
+    "expected_docs": [
+      "warehouse_sla"
+    ]
+  },
+  {
+    "query": "When do finance reconciliation tables finalize each morning?",
+    "expected_docs": [
+      "warehouse_sla"
+    ]
+  },
+  {
+    "query": "How fast must a P1 incident be acknowledged?",
+    "expected_docs": [
+      "incident_runbook"
+    ]
+  },
+  {
+    "query": "Within how many hours must a blameless postmortem be published?",
+    "expected_docs": [
+      "incident_runbook"
+    ]
+  },
+  {
+    "query": "Which identifiers are classified as Restricted PII and blocked from LLM APIs?",
+    "expected_docs": [
+      "pii_compliance"
+    ]
+  },
+  {
+    "query": "When are customer support transcripts masked and purged?",
+    "expected_docs": [
+      "pii_compliance"
+    ]
+  },
+  {
+    "query": "What is the rate limit for Standard tier API clients?",
+    "expected_docs": [
+      "api_rate_limits"
+    ]
+  },
+  {
+    "query": "How should clients handle HTTP 429 rate limit responses?",
+    "expected_docs": [
+      "api_rate_limits"
+    ]
+  },
+  {
+    "query": "What is the maximum instant refund an agent can issue without manager approval?",
+    "expected_docs": [
+      "refund_escalation"
+    ]
+  },
+  {
+    "query": "How many business days do we have to respond to billing chargeback disputes?",
+    "expected_docs": [
+      "refund_escalation"
+    ]
+  },
+  {
+    "query": "What health endpoints and port are required for production Docker containers?",
+    "expected_docs": [
+      "cicd_deployment"
+    ]
+  },
+  {
+    "query": "What release gates are required before merging a pull request to main?",
+    "expected_docs": [
+      "cicd_deployment"
+    ]
+  }
+]
