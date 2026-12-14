@@ -1,0 +1,24 @@
+name: RAG Evaluation & Test CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  eval-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run 24-query retrieval eval & assert Recall@3 >= 0.95
+        run: |
+          python -m src.evaluator
+          python -c 'import json; r=json.load(open("docs/eval_results.json")); assert r["hybrid_rrf"]["recall_at_3"] >= 0.95, r'
+      - name: Run unit tests
+        run: pytest -v
